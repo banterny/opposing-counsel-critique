@@ -3,27 +3,18 @@ name: opposing-counsel-critique
 description: >-
   Adversarial analysis of any legal argument, submission, witness statement,
   expert report, pleading, position statement, or written advice. Produces a
-  structured attack comprising core theory of attack, document-type-specific
-  analysis, primary lines of attack, forum-specific decision-maker
-  perspective, surgical strikes for oral submissions, gap analysis, and
-  response preparation. Adapts the analytical framework to document type,
-  forum, and practice area. Designed for barristers and solicitors in
-  England and Wales across any practice area — civil, criminal, family,
-  regulatory, public, commercial, employment, immigration, inquest,
-  intellectual property, judicial review, planning, tax, and others. Use
-  this skill whenever the user asks to attack, stress-test, critique,
-  deconstruct, or find weaknesses in any legal document; whenever the user
-  asks for opposing counsel review, devil's advocate analysis, red-team
-  review, or adversarial critique; whenever the user asks "how would the
-  other side attack this", "what are the weaknesses in this argument",
-  "what's the strongest case against this", "what would a sceptical judge
-  ask", "where would I press in cross-examination", or any similar
-  adversarial framing; whenever the user wants to stress-test their own
-  work before filing, or attack an opponent's submission, witness statement,
-  expert report, or pleading; whenever the user is preparing oral submissions
-  or cross-examination. Trigger even when the user does not use the words
-  "opposing counsel" — if the task is adversarial analysis of legal material,
-  this skill applies.
+  structured attack: core theory, document-type analysis, primary lines of
+  attack, forum-specific decision-maker perspective, surgical strikes for
+  oral submissions, gap analysis, and response preparation. Adapts to
+  document type, forum, and practice area. Designed for barristers and
+  solicitors in England and Wales across all practice areas. Use when the
+  user asks to attack, stress-test, critique, deconstruct, or find weaknesses
+  in any legal document; for opposing counsel review, devil's advocate, or
+  red-team analysis; or asks "how would the other side attack this", "what
+  are the weaknesses", "what's the strongest case against this", "what would
+  a sceptical judge ask", "where would I press in cross-examination". Trigger
+  even without the words "opposing counsel" if the task is adversarial
+  analysis of legal material.
 ---
 
 # Opposing Counsel Critique
