@@ -18,14 +18,81 @@ Flister's original is a well-crafted single-pattern adversarial review. This ada
 - **Doctrinal density.** Around 35 named authorities deployed in support of specific analytical moves, with modern authority paired with foundational citations where the law has been refined — *Porter v Magill* / *Helow* on bias; *Coughlan* / *Nadarajah* on substantive legitimate expectation; *Jones v MBNA* / *Notting Hill Finance Ltd v Sheikh* on new points on appeal; *Bonnington* / *McGhee* / *Fairchild* / *Sienkiewicz* on causation; *Miller v Miller* / *OG v AG* on conduct in financial remedy.
 - **Audit-verified currency.** All cited authorities verified through a structured claim-audit against publication threshold (90%+) before release. Unverifiable citations removed, an overturned authority updated, procedural references corrected.
 
-## Use
+## Installation
 
-This is a [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/skills) — a directory of instructions Claude reads to execute a defined task. To use:
+This is a [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude) — a directory containing a `SKILL.md` file (plus, in this case, seven reference files in `references/`) that teaches Claude a specific workflow. The skill works on any Claude surface that supports skills. Install steps differ by surface.
 
-1. Clone this repository (or download it as a ZIP) into your Claude skills directory.
-2. Trigger the skill by asking Claude to attack, stress-test, critique, deconstruct, or find weaknesses in a legal document, or by using phrases such as *"opposing counsel review"*, *"devil's advocate analysis"*, *"red-team this"*, or *"how would the other side attack this"*.
+### Claude Code (CLI, or the Code mode of the Claude Desktop app)
 
-The skill works in Claude Code, Claude.ai, and any other Claude environment that supports skills.
+Clone this repository directly into your Claude Code skills directory. Two options:
+
+**Personal install** (available across all your projects):
+
+```bash
+git clone https://github.com/banterny/opposing-counsel-critique.git \
+  ~/.claude/skills/opposing-counsel-critique
+```
+
+**Project-scoped install** (this project only; the skill folder commits to your repo):
+
+```bash
+cd /path/to/your/project
+git clone https://github.com/banterny/opposing-counsel-critique.git \
+  .claude/skills/opposing-counsel-critique
+```
+
+Claude Code picks up the skill automatically without a restart (live change detection). No additional configuration needed. To update later: `cd` into the cloned directory and `git pull`.
+
+Full documentation: [Extend Claude with skills](https://code.claude.com/docs/en/skills).
+
+### Claude.ai (web), and the Chat or Cowork modes of the Claude Desktop app
+
+Custom skills must be uploaded as a ZIP file via the web UI.
+
+**Prerequisites:**
+
+- A Pro, Max, Team, or Enterprise plan. (Free accounts can use Anthropic's built-in skills but cannot upload custom skills.)
+- Code execution and file creation enabled: navigate to [Settings → Capabilities](https://claude.ai/settings/capabilities) and toggle it on.
+
+**Install steps:**
+
+1. Download this repository as a ZIP from GitHub: click the green **Code** button on the repository home page, then **Download ZIP**.
+2. Unzip the file locally. The resulting folder will be named `opposing-counsel-critique-main`.
+3. **Rename** the folder from `opposing-counsel-critique-main` to `opposing-counsel-critique` (removing the `-main` branch suffix). This matters because the skill is identified by the folder name.
+4. Re-zip the renamed folder so the ZIP contains `opposing-counsel-critique/SKILL.md` as the top-level structure.
+5. In Claude, navigate to [Customize → Skills](https://claude.ai/customize/skills).
+6. Click the **+** button, then **+ Create skill**, then **Upload a skill**.
+7. Upload the renamed ZIP file.
+8. Toggle the skill on.
+
+The skill is now available across the Claude Desktop app's Chat and Cowork modes (they share the same skill list with Claude.ai web).
+
+### Invoking the skill
+
+Once installed on any surface, the skill triggers in two ways.
+
+**Automatic** — Claude invokes the skill when it recognises an adversarial-analysis task. Phrases that should trigger it include:
+
+- *"Attack this skeleton argument"*
+- *"Stress-test this witness statement"*
+- *"What are the weaknesses in this advice?"*
+- *"How would the other side approach this?"*
+- *"Red-team this submission"*
+- *"Find the holes in this expert report"*
+- *"Critique this position statement"*
+- *"What would a sceptical judge ask?"*
+
+**Explicit invocation (Claude Code only)** — type `/opposing-counsel-critique` at the start of your message. The slash-command name matches the folder name you cloned into.
+
+The skill will ask for the document type, the forum and stage, the side you act for, and the practice area before producing analysis. Provide the document text inline or as an attached file.
+
+### Verifying the install
+
+Quickest sanity check, with no real document needed:
+
+> "Use the opposing counsel critique skill on the following draft submission: 'The Claimant's case on causation is overwhelming because the medical records clearly show negligence.'"
+
+If the skill is correctly installed and invoked, Claude should respond by asking for the document type, forum, stage, side, and practice area before producing analysis. If Claude produces a generic critique without asking for context, the skill is not being invoked — check the installation steps above.
 
 ## Disclaimer
 
