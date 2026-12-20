@@ -10,22 +10,24 @@ inquiry, or exceed the proper limits on IP submissions.
 
 ## What an IP can and cannot do
 
-A critical constraint, often misunderstood: an IP cannot invite the
-coroner to make particular findings of fact, nor seek to persuade the
-coroner that one witness should be preferred over another. The proper
-position is that an IP may address the coroner neutrally on the
-evidence that has been heard or received — drawing attention to it,
-summarising it, identifying its strengths and weaknesses — but may
-not advocate for particular factual conclusions. A submission that
-argues "the coroner should find that X happened" is overreach. The
-fact-finding function belongs to the coroner (or jury), not to the
-IPs.
+A critical constraint, often misunderstood: no person may address the
+coroner or the jury as to the facts of who the deceased was and how,
+when and where they came by their death (Coroners (Inquests) Rules
+2013, r.27). The Chief Coroner's Bench Guidance reads this not as a ban
+on mentioning facts at all in legal submissions, but as a prohibition on
+seeking to persuade the coroner which facts to find where alternative
+factual scenarios are available (Chapter 15, para 101). An IP may
+therefore refer to the evidence in support of a submission of law, such
+as which conclusions are open, but may not advocate for particular
+factual conclusions. A submission that argues "the coroner should find
+that X happened" is overreach. The fact-finding function belongs to the
+coroner (or jury), not to the IPs.
 
-Identify any submission that crosses this line. Assertions about what
-"the evidence shows", invitations to prefer one witness's account
-over another's, or attempts to advance a particular factual narrative
-are vulnerable to challenge. The cleanest objection is structural:
-that the submission has stepped outside the inquisitorial frame.
+Identify any submission that crosses this line. Invitations to prefer
+one witness's account over another's, assertions of what "the evidence
+shows" on a disputed point, or attempts to advance a particular factual
+narrative are vulnerable to challenge. The cleanest objection is rule 27
+itself: that the submission has stepped outside the inquisitorial frame.
 
 ## Adaptations to the Core Framework
 
@@ -90,9 +92,12 @@ that properly address the issues?
 ## Written submissions on conclusions
 
 At the end of an inquest, interested persons typically provide
-written submissions on conclusions. A complete submission must
-engage with the following; one that omits any of them is
-incomplete and exposes the IP at the substantive hearing.
+written submissions on conclusions. Rule 27 does not prevent this: which
+conclusions should be considered, or left to a jury, is a question of
+law (Chapter 15, para 100). Each point below should be put in that way —
+what is open on the evidence, not what should be found. A complete
+submission must engage with the following, where they arise; one that
+omits any of them is incomplete.
 
 **Galbraith plus test.** The coroner applies a two-stage test when
 deciding what conclusions to leave to themselves (or to the jury):
@@ -114,25 +119,67 @@ submission should engage with which short-form conclusions are
 properly available on the evidence and which are not, and address
 the Galbraith plus test for each.
 
-**Narrative conclusion.** A narrative is a brief, neutral, factual
-statement that may be used where the short-form conclusions cannot
-adequately capture how the death occurred. The submission should
-address whether a narrative is appropriate, and (if proposed) the
-narrative wording the IP suggests. The wording must be factual and
-neutral; it must not appear to assign blame or determine civil or
-criminal liability (s.10(2) Coroners and Justice Act 2009).
+**Neglect.** Not a conclusion in itself, but it may form part of one. It
+means a gross failure to provide adequate nourishment or liquid, or to
+provide or procure basic medical attention, shelter or warmth, for
+someone in a dependent position who cannot provide it for themselves
+(*R v HM Coroner for North Humberside and Scunthorpe, ex p Jamieson*
+[1995] QB 1, quoted in Chapter 15, para 80). It is not the same as
+negligence. It needs a clear and direct causal connection with the
+death: a contribution that was probable, not merely possible, and, for
+an omission, that adequate care would probably have saved or prolonged
+life (paras 82–83). Is neglect raised, or conspicuously avoided? Are
+gross failure, dependency and causation each addressed?
+
+**Narrative conclusion.** A narrative may be used where the short-form
+conclusions cannot adequately capture how the death occurred. In a
+non-Article 2 inquest it should be a brief, neutral, factual statement
+expressing no judgment or opinion. In an Article 2 inquest it may be
+judgmental on the central issues, using words such as "inadequate" or
+"failure" (Chapter 15, paras 91–92). In either, it must not be framed so
+as to appear to determine civil liability, or criminal liability on the
+part of a named person (s.10(2) Coroners and Justice Act 2009). The
+submission should address whether a narrative is appropriate and which
+issues it should cover. Any proposed wording should be put as a
+submission of law: that it is open to the coroner (or jury), applying
+the Galbraith plus test, to return a narrative conclusion which finds X.
+Wording that instead urges the coroner to find X, or to prefer one side
+of a factual dispute, is open to objection under rule 27.
 
 **Causative factors.** The threshold for inclusion of a factor in
-the conclusion is that it must have made a *more than minimal,
-negligible or trivial* contribution to the death (Chief Coroner's
-Guidance, Chapter 15). This is not a "but-for" test; it is sufficient
+the conclusion as a cause is that, on the balance of probabilities, it
+*more than minimally, negligibly or trivially* contributed to the death
+(Chapter 15, para 45). This is not a "but-for" test; it is sufficient
 that the factor materially contributed. The submission should
-identify which factors meet this threshold, and which do not. A
-factor that is admitted but non-causative does not belong in the
-Record of Inquest.
+identify which factors are capable of meeting this threshold, and which
+are not.
+
+**Admitted or possibly causative failings.** Do not assume that a
+failing which was not probably causative stays out of the Record of
+Inquest.
+
+- **Article 2 inquests.** The coroner has a power, not a duty, to include
+  possible causes (Chapter 15, para 38). Where a violation of the right
+  to life cannot be wholly excluded, admitted failings forming part of
+  the circumstances of the death should be recorded even if they cannot
+  be found causative, with an explanation to that effect (*R (Tainton) v
+  HM Senior Coroner for Preston and West Lancashire* [2016] EWHC 1396
+  (Admin) at [73]–[74]; but not in every case: [79]). Whether that is a
+  duty or a power was left open in *R (Henshaw) v HM Assistant Coroner
+  for Derby and Derbyshire* [2025] EWHC 357 (Admin) at [61]. A failing
+  that could not even theoretically have contributed to the death is not
+  left to the jury to record (Chapter 15, para 99(d)).
+- **Other inquests.** A non-causative matter should be recorded only
+  where the Record would be deficient without it, for example because it
+  is an integral part of the factual matrix (para 33).
+
+Attack a submission that says an admitted failing must be left out
+simply because causation was not proved.
 
 **Standard of proof.** The civil standard (balance of probabilities)
-applies to all factual matters and to all conclusions.
+applies to all factual matters and to all conclusions, including suicide
+and unlawful killing (*R (Maughan) v HM Senior Coroner for Oxfordshire*
+[2020] UKSC 46 at [96]–[97]).
 
 ---
 
@@ -144,5 +191,5 @@ questioning for the inquest hearing, applications to widen scope if
 appropriate, requests for disclosure of documents the submission
 implies exist but does not exhibit, objections to submissions that
 exceed the proper limits on IP advocacy, and points for the user's
-own submissions (on the evidence and on conclusions) if not yet
-filed.
+own submissions on conclusions, within the rule 27 limits above, if
+not yet filed.

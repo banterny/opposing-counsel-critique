@@ -10,7 +10,8 @@ Counterclaim, or analogous statement of case, replace Section 3.2
 
 Check for compliance with CPR Part 16, relevant Practice Directions, and
 the statement of truth. Note any omission — these are not merely technical:
-a missing or defective statement of truth can be struck out.
+a statement of case not verified by a statement of truth can be struck out
+(CPR 22.2(2)).
 
 ### Particularity of substantive allegations
 
@@ -32,10 +33,18 @@ Practice-area examples of what particularity requires in practice:
   identify the professional, the duty owed, the act or omission, and how
   the conduct fell below the standard expected of a reasonably competent
   practitioner.
-- **Misrepresentation, fraud, deceit**: plead with particularity per CPR
-  PD 16 — fraud cannot be inferred and the constituent elements (the
-  representation, its falsity, knowledge, reliance, loss) must each be
-  set out.
+- **Misrepresentation, fraud, deceit**: any allegation of fraud, and the
+  details of any misrepresentation, must be specifically set out (CPR
+  PD 16 para 8.2), with each constituent element (the representation, its
+  falsity, knowledge, reliance, loss). Dishonesty can be inferred, but only
+  from primary facts that are themselves pleaded and that make dishonesty
+  more likely than innocence or negligence (*Sofer v Swissindependent
+  Trustees SA* [2020] EWCA Civ 699 at [23]). Look for the pleaded fact that
+  tilts the balance; if there is none, the allegation is vulnerable. That
+  fact is not needed where dishonesty is alleged directly rather than by
+  inference, for example on a whistle-blower's first-hand account (*Persons
+  Identified in Schedule 1 v Standard Chartered PLC* [2024] EWCA Civ 674 at
+  [47]).
 - **Statutory causes of action**: each element of the statutory cause
   must be pleaded; do not rely on the statute being read into the
   pleading by implication.
@@ -58,10 +67,15 @@ Identify any positions that cannot logically coexist.
 
 ### Admissions and non-admissions (Defences)
 
-In a Defence, are non-admissions used appropriately, or are they deployed
-to avoid engaging with allegations that the defendant must know to be true
-or false? Excessive non-admissions can indicate a Defence that has not been
-properly investigated, and may be vulnerable to challenge.
+A Defence must deal with every allegation: deny it, admit it, or say that
+the defendant is unable to admit or deny it and requires it to be proved
+(CPR 16.5(1)). A denial must be reasoned and must state any different
+version of events (16.5(2)). Subject to 16.5(3) and (4), an allegation not
+dealt with is taken to be admitted (16.5(5)). Are non-admissions used
+appropriately, or are they deployed to avoid engaging with allegations that
+the defendant must know to be true or false? Excessive non-admissions can
+indicate a Defence that has not been properly investigated, and may be
+vulnerable to challenge.
 
 ### Condition and prognosis / quantum (where relevant)
 

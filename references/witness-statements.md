@@ -9,6 +9,19 @@ statement.
 Assess each of the following. Report only those that yield substantive
 findings — do not force analysis where nothing material arises.
 
+### Compliance with the forum's rules
+
+In civil claims the statement must, if practicable, be in the witness's
+own words, and must indicate which matters are within their own knowledge
+and which are information or belief, with the source (CPR PD 32 paras
+18.1–18.2). Trial statements in the Business and Property Division must
+also comply with PD 57AC: matters of fact within personal knowledge, a
+list of the documents the witness has referred to or been referred to, no
+argument, and a signed certificate of compliance (paras 3.2, 4.3; Appendix
+para 3.6).
+Non-compliance may lead to the statement being struck out or redrafted,
+or to costs (para 5.2). Elsewhere, check the forum's own rules.
+
 ### Internal consistency
 
 Identify contradictions, shifts in register, and variations in specificity

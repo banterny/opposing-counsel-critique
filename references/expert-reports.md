@@ -9,12 +9,17 @@ report or joint statement.
 Assess each of the following. Report only those that yield substantive
 findings.
 
-### Part 35 compliance
+### Compliance with the forum's expert rules
 
-Check for the required declaration, statement of truth, and confirmation
-of duty to the court. Note any omission — these are not formalities.
-Non-compliance is a legitimate basis to challenge the weight of the
-evidence.
+In civil claims, check for what CPR 35.10 and PD 35 paras 3.2–3.3 require,
+including the statement of the expert's duty to the court, the substance
+of material instructions, the range of opinion, and the statement of
+truth. Elsewhere, use the forum's own rules: FPR Part 25 (family),
+Criminal Procedure Rules Part 19, Court of Protection Rules Part 15, or
+the relevant tribunal, regulatory, coronial or arbitral provisions. Do
+not attack a report for breaching Part 35 where Part 35 does not apply.
+Note any omission — these are not formalities. Non-compliance is a
+legitimate basis to challenge the weight of the evidence.
 
 ### Transparency of reasoning
 
@@ -40,29 +45,32 @@ taxonomy:
 
 - **But-for** — the orthodox test in single-cause cases.
 - **Material contribution to injury** — applies where the breach
-  materially contributed (more than de minimis) to the injury,
-  *whether the injury is divisible or indivisible*. The principle
-  originated in *Bonnington Castings Ltd v Wardlaw* [1956] AC 613;
-  *Bailey v Ministry of Defence* [2008] EWCA Civ 883; [2009] 1 WLR
-  1052 confirmed its application beyond classic divisible-injury
-  contexts; and *Holmes v Poeton Holdings Ltd* [2023] EWCA Civ 1377
-  (Stuart-Smith LJ) cut through the assumption that a divisible
-  injury was required, holding that material contribution applies
-  to indivisible injuries too. Where the principle applies, the
-  claimant does not have to show the injury would not have occurred
-  but for the tortious cause.
+  materially contributed (more than de minimis) to the injury. The
+  principle originated in *Bonnington Castings Ltd v Wardlaw* [1956] AC
+  613 and was applied in *Bailey v Ministry of Defence* [2008] EWCA Civ
+  883; [2009] 1 WLR 1052. *Holmes v Poeton Holdings Ltd* [2023] EWCA Civ
+  1377 (Stuart-Smith LJ) rejected the argument that it is confined to
+  divisible injuries: it applies to indivisible injuries, and where it
+  does the claimant need not show the injury would not have occurred but
+  for the tortious cause ([63], [71]). Divisible injuries are approached
+  differently ([60]). The contribution must still be proved: the claim
+  in *Holmes* failed because the evidence showed a risk factor and a
+  plausible mechanism, not a contribution to the claimant's disease
+  ([112], [119], [123]).
 - **Material increase in risk** — applies in narrowly defined
   circumstances of scientific uncertainty where the breach
   materially increased the risk of the injury but but-for causation
   cannot be proved (*McGhee v National Coal Board* [1973] 1 WLR 1;
   extended in *Fairchild v Glenhaven Funeral Services Ltd* [2002]
-  UKHL 22; confined and refined in *Sienkiewicz v Greif (UK) Ltd*
-  [2011] UKSC 10).
+  UKHL 22; applied to mesothelioma after a single tortious exposure,
+  and a "doubles the risk" threshold rejected, in *Sienkiewicz v Greif
+  (UK) Ltd* [2011] UKSC 10 at [107], [113]).
 
 A "material" contribution or increase is more than de minimis but
 does not need to be the sole or principal cause. An expert who
 treats the divisible/indivisible distinction as still gating the
-material contribution test post-*Holmes v Poeton*, or who reaches
+material contribution test post-*Holmes v Poeton*, who treats
+evidence of increased risk as proof of contribution, or who reaches
 for material increase in risk where but-for would do, has
 misidentified the case.
 

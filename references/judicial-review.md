@@ -31,18 +31,37 @@ careful framing. Identify any justiciability difficulty.
 ### Alternative remedy
 
 Is there a statutory appeal or other alternative remedy that should
-have been pursued first? Section 31(2A) SCA 1981 requires the court to
-refuse a remedy where it is highly likely that the outcome would not
-have been substantially different. Separately, the courts will refuse
-permission as a matter of discretion where an adequate alternative
-remedy exists or where the claimant has failed to exhaust statutory
-appeal routes (*R v Chief Constable of Merseyside, ex p Calveley*
-[1986] QB 424 — JR refused as premature pending statutory appeal,
-though the appeal there ultimately succeeded on different grounds).
-The modern judicial steer is to consider alternative dispute
-resolution before issuing (*R (Cowl) v Plymouth City Council* [2001]
-EWCA Civ 1935, per Lord Woolf CJ). Defendants should always plead
-alternative remedy if available.
+have been pursued first? Where an adequate alternative remedy exists,
+the court will as a matter of discretion refuse to entertain the claim
+save in exceptional cases (*R (Willford) v Financial Services Authority*
+[2013] EWCA Civ 677 at [20], [36]). *R v Chief Constable of Merseyside,
+ex p Calveley* [1986] QB 424 is an example of the exception: the Court
+of Appeal granted judicial review even though a statutory appeal was
+pending, because delay amounting to an abuse of process had prejudiced
+the officers (see *Willford* at [23]). The parties are also expected to
+consider alternative dispute resolution before issuing (Pre-Action
+Protocol for Judicial Review, para 9; *R (Cowl) v Plymouth City Council*
+[2001] EWCA Civ 1935, per Lord Woolf CJ). Both sides should raise
+alternative remedy at the outset: the claimant in the Statement of Facts
+and Grounds, the defendant in its Summary Grounds (*R (Griffiths-Fowell)
+v Birmingham City Council* [2026] EWCA Civ 920 at [81]–[84]).
+
+### Outcome not substantially different (s.31(2A))
+
+This is a separate point from alternative remedy. The court must refuse
+relief if it appears highly likely that the outcome for the applicant
+would not have been substantially different had the conduct complained
+of not occurred (s.31(2A) Senior Courts Act 1981), unless it disregards
+that requirement for reasons of exceptional public interest (s.31(2B)).
+At the permission stage the court may raise the question itself, must
+consider it if the defendant asks, and must refuse permission if the
+same test is met, with the same exception (s.31(3C)–(3E)). The court
+assesses the impact of the error on the decision actually made; it does
+not predict what the public body might have done, and if it cannot tell,
+the test is unlikely to be met (*R (Bradbury) v Brecon Beacons National
+Park Authority* [2025] EWCA Civ 489 at [71]). Has the defendant taken
+the point and supported it with evidence? Has the claimant confronted
+it?
 
 ### Delay (CPR 54.5)
 
@@ -50,40 +69,66 @@ Has the claim been brought promptly and in any event within three
 months of the grounds first arising? Identify any delay issue. Even
 within three months, the court can refuse permission for lack of
 promptness (*R (Finn-Kelcey) v Milton Keynes Council* [2008] EWCA Civ
-1067). Note that planning JR is subject to a six-week limit and
-procurement JR to thirty days (CPR 54.5(5), (6)) — the standard
-three-month limit does not apply in those contexts.
+1067). Note that planning JR is subject to a six-week limit (CPR
+54.5(5)) and procurement JR, in general, to thirty days from actual or
+constructive knowledge of the grounds (CPR 54.5(6) for the Public
+Contracts Regulations 2015; CPR 54.5(6A) for the Procurement Act 2023)
+— the standard three-month limit does not apply in those contexts.
 
 ### Pre-Action Protocol compliance
 
 Has the pre-action protocol been followed? Identify any non-compliance
-and its consequences (potentially adverse costs at the substantive
-hearing).
+and its consequences (it may affect case management directions and
+costs: Protocol, para 7).
+
+### Duty of candour
+
+Every party owes the court a duty of candour and co-operation: it must
+ensure that information relevant to the issues is drawn to the court's
+attention, whether it supports or undermines its case (Administrative
+Court Judicial Review Guide 2026, para 15.1.2).
+
+- **Claimant** — must set out all material facts, any ouster provision
+  and any alternative appeal mechanism (CPR PD 54A para 4.1), and known
+  impediments such as delay or adverse case law; the duty continues
+  throughout (Guide, para 15.2.1).
+- **Defendant** — Summary Grounds should identify the relevant facts and
+  summarise the reasoning for the measure, unless reasons are given why
+  permission can be decided without that (PD 54A para 6.2(2)); Detailed
+  Grounds or evidence should identify the relevant facts and reasoning
+  (para 11.1).
+
+Identify what has been left out. If the document is the user's own, put
+any candour gap first: lack of candour can be taken into account in
+deciding permission (Guide, para 15.3.3).
 
 ### Identification of the impugned decision
 
-Is the precise decision being challenged clearly identified? Vague
-challenges to "the policy" or "the approach" are vulnerable to
-strike-out for lack of particularity. The impugned decision must be a
-discrete, identifiable act amenable to JR.
+Is the precise target of the challenge clearly identified? It may be an
+enactment, a decision, an action or a failure to act (CPR 54.1(2)(a)).
+Vague challenges to "the policy" or "the approach" are vulnerable at
+the permission stage: a policy can be challenged, but it must be
+identified with the same precision as a decision.
 
 ### Grounds — doctrinal classification
 
 The modern doctrinal framework is Lord Diplock's tripartite
 classification in *Council of Civil Service Unions v Minister for the
 Civil Service* (the GCHQ case) [1985] AC 374: **illegality**,
-**irrationality**, and **procedural impropriety**. Proportionality has
-since emerged as an effectively fourth head, in human-rights, retained
-EU law, and certain common-law contexts.
+**irrationality**, and **procedural impropriety**. Proportionality
+applies where Convention rights are engaged and informs review in
+certain common-law contexts, but it has not been adopted as a general
+ground of review (*Pham v Secretary of State for the Home Department*
+[2015] UKSC 19 at [104]–[105], per Lord Sumption).
 
 For each ground pleaded, identify which public-law category it
 engages. Misclassification is one of the most common JR pleading
 failures.
 
-- **Illegality** — ultra vires; error of law on the face of the
-  record; misdirection; abuse of discretion; fettering of discretion;
-  improper purpose; failure to consider relevant considerations or
-  taking into account irrelevant ones (*Padfield v Minister of
+- **Illegality** — ultra vires; error of law; misdirection; abuse of
+  discretion; fettering of discretion; improper purpose; failure to
+  consider relevant considerations or taking into account irrelevant
+  ones (*Padfield v Minister of
   Agriculture, Fisheries and Food* [1968] AC 997 on improper purpose;
   *Secretary of State for Education and Science v Tameside MBC* [1977]
   AC 1014 on relevant/irrelevant considerations and the duty to
@@ -104,15 +149,17 @@ failures.
   unambiguous, and unqualified representation required (*R v North
   and East Devon Health Authority, ex parte Coughlan* [2001] QB 213;
   doctrinal refinement in *R (Nadarajah) v Secretary of State for the
-  Home Department* [2005] EWCA Civ 1363, per Laws LJ — change of
-  policy must be proportionate to the legitimate aim pursued; further
-  refinement in *Bhatt Murphy (a firm) and Niazi v Independent
-  Assessor / Secretary of State for the Home Department* [2008] EWCA
-  Civ 755).
-- **Proportionality** — engaged in HRA, retained EU law, and certain
-  common-law contexts (*Pham v Secretary of State for the Home
-  Department* [2015] UKSC 19; *Kennedy v Charity Commission* [2014]
-  UKSC 20).
+  Home Department* [2005] EWCA Civ 1363 at [68]–[69], per Laws LJ,
+  obiter — departure from the promise must be proportionate to the
+  legitimate aim pursued; further refinement in *R (Bhatt Murphy) v
+  Independent Assessor* [2008] EWCA Civ 755 at [43] — a specific
+  undertaking, directed at a particular individual or group).
+- **Proportionality** — engaged in HRA and certain common-law contexts
+  (*Pham* at [98], per Lord Mance; *Kennedy v Charity Commission* [2014]
+  UKSC 20 at [54]). A ground resting on proportionality as a general
+  principle of EU law needs another legal basis: those principles ceased
+  to be part of domestic law at the end of 2023 (European Union
+  (Withdrawal) Act 2018 s.5(A4)).
 
 Identify any ground that:
 
@@ -126,8 +173,9 @@ Identify any ground that:
 
 Are the remedies sought consistent with the grounds? A quashing order
 requires an unlawful decision; a mandatory order requires a duty; a
-declaration may be sought where no other remedy is available; damages
-in JR are tightly limited. Identify any remedy mismatch.
+declaration may be granted alone or with other remedies, but is always
+discretionary; damages in JR are tightly limited (s.31(4) Senior Courts
+Act 1981). Identify any remedy mismatch.
 
 ## Document-Specific Pointers
 
@@ -137,7 +185,7 @@ The PAP letter sets the public-law theory before issue. Attack focuses
 on whether the legal basis is correctly identified, whether the
 impugned decision is precise enough, and whether the response (or lack
 of one) has properly addressed the grounds raised. PAP non-compliance
-by either party has costs consequences at the substantive hearing.
+by either party can have costs consequences.
 
 ### Statement of Facts and Grounds (claimant)
 
@@ -165,15 +213,16 @@ raised at the AoS stage but were not.
 ---
 
 For Section 3.4 ("If I Were the Judge"), write from the perspective of
-the Administrative Court judge considering permission, or the full court
-at the substantive hearing. The hardest question is usually whether the
-grounds engage public law properly or are really an attempt to
-re-litigate the merits.
+the Administrative Court judge considering permission, or the judge or
+Divisional Court at the substantive hearing. The hardest question is
+usually whether the grounds engage public law properly or are really an
+attempt to re-litigate the merits.
 
 For Surgical Strikes (3.5), focus on:
 
 - Standing or justiciability points argued at the permission stage
-- Alternative-remedy arguments
+- Alternative-remedy and s.31(2A) arguments
+- Failures of candour
 - Delay points
 - Misclassification of grounds (illegality vs irrationality vs
   procedural impropriety)
@@ -184,8 +233,10 @@ For Response Preparation (3.7), include:
 - Whether to apply for permission to be granted or refused on specific
   grounds
 - Cost-capping considerations — general costs-capping orders under
-  CPR 46.16 (post-permission JRs of public interest); environmental
-  cost capping in Aarhus Convention claims under CPR 46.24 to 46.27
-  (these are separate regimes — do not conflate)
+  CPR 46.16 to 46.19 (public interest proceedings, after permission:
+  Criminal Justice and Courts Act 2015 s.88); environmental cost
+  capping in Aarhus Convention claims under CPR 46.24 to 46.28 (these
+  are separate regimes — do not conflate)
 - Possible interim relief applications
-- Whether a Respondent's Notice or cross-claim is appropriate
+- For a claimant, whether to file a Reply to the Acknowledgment of
+  Service (CPR 54.8A)
