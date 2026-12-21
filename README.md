@@ -106,4 +106,4 @@ Apache 2.0. See [LICENSE](LICENSE) for the full text and [NOTICE](NOTICE) for th
 
 Anthony Searle — barrister at the English Bar.
 
-GitHub: [@omnivolent](https://github.com/omnivolent)
+GitHub: [@Omnivolent](https://github.com/omnivolent)
