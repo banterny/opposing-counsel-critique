@@ -29,7 +29,7 @@ Clone this repository directly into your Claude Code skills directory. Two optio
 **Personal install** (available across all your projects):
 
 ```bash
-git clone https://github.com/banterny/opposing-counsel-critique.git \
+git clone https://github.com/omnivolent/opposing-counsel-critique.git \
   ~/.claude/skills/opposing-counsel-critique
 ```
 
@@ -37,7 +37,7 @@ git clone https://github.com/banterny/opposing-counsel-critique.git \
 
 ```bash
 cd /path/to/your/project
-git clone https://github.com/banterny/opposing-counsel-critique.git \
+git clone https://github.com/omnivolent/opposing-counsel-critique.git \
   .claude/skills/opposing-counsel-critique
 ```
 
@@ -106,4 +106,4 @@ Apache 2.0. See [LICENSE](LICENSE) for the full text and [NOTICE](NOTICE) for th
 
 Anthony Searle — barrister at the English Bar.
 
-GitHub: [@banterny](https://github.com/banterny)
+GitHub: [@omnivolent](https://github.com/omnivolent)
